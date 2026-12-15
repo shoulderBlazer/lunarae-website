@@ -1,3 +1,9 @@
+/* Self-hosted Quicksand keeps page typography available without remote font requests. */
+@font-face { font-family: 'Quicksand'; font-style: normal; font-weight: 300; font-display: swap; src: url('assets/fonts/quicksand/Quicksand-300.ttf') format('truetype'); }
+@font-face { font-family: 'Quicksand'; font-style: normal; font-weight: 400; font-display: swap; src: url('assets/fonts/quicksand/Quicksand-400.ttf') format('truetype'); }
+@font-face { font-family: 'Quicksand'; font-style: normal; font-weight: 500; font-display: swap; src: url('assets/fonts/quicksand/Quicksand-500.ttf') format('truetype'); }
+@font-face { font-family: 'Quicksand'; font-style: normal; font-weight: 600; font-display: swap; src: url('assets/fonts/quicksand/Quicksand-600.ttf') format('truetype'); }
+@font-face { font-family: 'Quicksand'; font-style: normal; font-weight: 700; font-display: swap; src: url('assets/fonts/quicksand/Quicksand-700.ttf') format('truetype'); }
 /* Shared navigation and the parent/Thriller pages. Bedtime keeps its original styles. */
 .site-nav { position: relative; z-index: 50; background: #faf9fc; border-bottom: 1px solid #dfdbe5; color: #34303d; font-family: 'Quicksand', sans-serif; }
 .site-nav-inner { width: min(1200px, calc(100% - 48px)); margin: auto; padding: 16px 0; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
@@ -45,9 +51,8 @@
 /* Paint the light footer to the viewport edges without changing its shell geometry. */
 .brand-footer { background: #faf9fc; color: #34303d; box-shadow: 0 0 0 100vmax #faf9fc; clip-path: inset(0 -100vmax); }
 .footer-links { display: flex; flex-wrap: wrap; gap: 12px 24px; font-size: 13px; }
-.footer-links a, .footer-links button { color: inherit; text-decoration: none; }
-.footer-links button { padding: 0; border: 0; background: transparent; cursor: pointer; }
-.footer-links a:hover, .footer-links button:hover { text-decoration: underline; }
+.footer-links a { color: inherit; text-decoration: none; }
+.footer-links a:hover { text-decoration: underline; }
 .brand-footer > p { font-size: 12px; }
 .thriller-page { background: #121215; color: #f5f2f3; }
 .thriller-hero { display: grid; grid-template-columns: 1.25fr 1fr; align-items: center; gap: 56px; padding: 88px 0; }
@@ -187,10 +192,8 @@
 .thriller-page .site-nav-links a[aria-current] { color: #f17986; }
 .thriller-page .brand-footer { background: #121215; color: #f5f2f3; border-top-color: #30272c; box-shadow: 0 0 0 100vmax #121215; }
 .thriller-page .brand-footer .site-brand,
-.thriller-page .brand-footer .footer-links a,
-.thriller-page .brand-footer .footer-links button { color: #f5f2f3; }
-.thriller-page .brand-footer .footer-links a:hover,
-.thriller-page .brand-footer .footer-links button:hover { color: #f17986; }
+.thriller-page .brand-footer .footer-links a { color: #f5f2f3; }
+.thriller-page .brand-footer .footer-links a:hover { color: #f17986; }
 .thriller-page .brand-footer > p { color: #c1b8c0; }
 /* Bedtime Stories only: lavender navigation and footer to match its hero. */
 .bedtime-page .site-nav { background: #f6f4ff; border-bottom-color: #ddd3f0; color: #2a2a2a; }
@@ -200,10 +203,8 @@
 .bedtime-page .site-nav-links a[aria-current] { color: #725698; }
 .bedtime-page .brand-footer { background: #eae4ff; color: #2a2a2a; border-top-color: #cbbde6; box-shadow: 0 0 0 100vmax #eae4ff; }
 .bedtime-page .brand-footer .site-brand,
-.bedtime-page .brand-footer .footer-links a,
-.bedtime-page .brand-footer .footer-links button { color: #2a2a2a; }
-.bedtime-page .brand-footer .footer-links a:hover,
-.bedtime-page .brand-footer .footer-links button:hover { color: #725698; }
+.bedtime-page .brand-footer .footer-links a { color: #2a2a2a; }
+.bedtime-page .brand-footer .footer-links a:hover { color: #725698; }
 .bedtime-page .brand-footer > p { color: #5f5a69; }
 .legal-document a, .legal-header a { color: #51416f; text-underline-offset: 4px; }
 .legal-document code { padding: 2px 5px; border-radius: 5px; background: #e9e6ec; font: .9em ui-monospace, monospace; }

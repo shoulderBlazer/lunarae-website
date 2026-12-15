@@ -15,38 +15,8 @@
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="LunaRae: Bedtime Stories | Personalised Bedtime Stories">
     <meta name="twitter:description" content="Create gentle, personalised bedtime stories from your ideas with LunaRae: Bedtime Stories, designed for parents and children to enjoy together.">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="icon" type="image/png" href="images/app_icon.png">
-    <link rel="stylesheet" href="cookie-consent.css">
-    <script src="cookie-consent.js"></script>
-    <script src="analytics.js"></script>
     <script src="site-components.js" defer></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        luna: {
-                            gradientStart: '#F6F4FF',
-                            gradientEnd: '#EAE4FF',
-                            primary: '#B9A8E5',
-                            secondary: '#FFD6C9',
-                            card: '#FFFFFF',
-                            textPrimary: '#2A2A2A',
-                            textSecondary: '#6B6B6B',
-                            inputBg: '#FFFBF5',
-                        }
-                    },
-                    fontFamily: {
-                        'quicksand': ['Quicksand', 'sans-serif'],
-                    }
-                }
-            }
-        }
-    </script>
     <style>
         body {
             font-family: 'Quicksand', sans-serif;
@@ -95,6 +65,7 @@
         }
     </style>
     <link rel="stylesheet" href="brand.css">
+    <link rel="stylesheet" href="bedtime.css">
 </head>
 <body class="brand-page bedtime-page min-h-screen text-luna-textPrimary overflow-x-hidden">
     <!-- Stars Background -->
@@ -122,9 +93,9 @@
                 <img class="bedtime-hero-logo" src="images/app_icon.png" alt="" width="88" height="88">
                 <h1><span>Magical</span> Bedtime Stories,<br>Created Just for <span>Your Child</span></h1>
                 <p class="intro">LunaRae uses AI to craft gentle, personalized bedtime stories that spark imagination and bring sweet dreams.</p>
-                <div class="bedtime-store-buttons">
-                    <a href="https://apps.apple.com/app/lunarae/id6756271759" data-ga-event="app_store_click" data-ga-button-text="Download on the App Store"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="48"></a>
-                    <a href="https://play.google.com/store/apps/details?id=com.lunarae.mobile" data-ga-event="google_play_click" data-ga-button-text="GET IT ON Google Play"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="GET IT ON Google Play" height="48"></a>
+                <div class="bedtime-store-buttons store-buttons">
+                    <a href="https://apps.apple.com/app/lunarae/id6756271759"><img src="images/app-store-badge.svg" alt="Download on the App Store" width="120" height="40"></a>
+                    <a href="https://play.google.com/store/apps/details?id=com.lunarae.mobile"><img src="images/google-play-badge.png" alt="GET IT ON Google Play" width="129" height="50"></a>
                 </div>
             </div>
             <div class="bedtime-phone-panel" aria-label="Bedtime Stories app preview">
@@ -135,7 +106,7 @@
                             <img src="images/lunarae_logo_1024x1024.png" alt="LunaRae Logo" class="w-32 h-32 mb-4">
                             <p class="text-sm text-luna-textSecondary italic text-center mb-4">Create me a magical story about:</p>
                             <div class="w-full bg-luna-inputBg rounded-2xl p-3 text-sm text-luna-textSecondary">A sleepy unicorn who can't find her stars…</div>
-                            <button class="mt-4 w-full bg-gradient-to-r from-luna-primary to-luna-primary/80 py-3 rounded-full text-sm font-semibold text-white" data-ga-event="download_button_click" data-ga-button-text="Create My Bedtime Story">Create My Bedtime Story</button>
+                            <button class="mt-4 w-full bg-gradient-to-r from-luna-primary to-luna-primary/80 py-3 rounded-full text-sm font-semibold text-white">Create My Bedtime Story</button>
                         </div>
                     </div>
                 </div>
@@ -172,8 +143,8 @@
             <p class="eyebrow">Your next bedtime story awaits</p>
             <h2 id="download-title">LunaRae: Bedtime Stories</h2>
             <div class="bedtime-store-buttons store-buttons">
-                <a href="https://apps.apple.com/app/lunarae/id6756271759" data-ga-event="app_store_click" data-ga-button-text="Download on the App Store"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="48"></a>
-                <a href="https://play.google.com/store/apps/details?id=com.lunarae.mobile" data-ga-event="google_play_click" data-ga-button-text="GET IT ON Google Play"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="GET IT ON Google Play" height="48"></a>
+                <a href="https://apps.apple.com/app/lunarae/id6756271759"><img src="images/app-store-badge.svg" alt="Download on the App Store" width="120" height="40"></a>
+                <a href="https://play.google.com/store/apps/details?id=com.lunarae.mobile"><img src="images/google-play-badge.png" alt="GET IT ON Google Play" width="129" height="50"></a>
             </div>
         </section>
     </main>

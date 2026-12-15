@@ -1,0 +1,45 @@
+/* Locally served equivalent of the Tailwind utilities used by bedtime-stories.html. */
+.bedtime-page.min-h-screen { min-height: 100vh; min-height: 100svh; }
+.bedtime-page.text-luna-textPrimary { color: #2a2a2a; }
+.bedtime-page.overflow-x-hidden { overflow-x: hidden; }
+.bedtime-page .fixed { position: fixed; }
+.bedtime-page .inset-0 { inset: 0; }
+.bedtime-page .pointer-events-none { pointer-events: none; }
+.bedtime-page .overflow-hidden { overflow: hidden; }
+.bedtime-page .w-1 { width: .25rem; }
+.bedtime-page .h-1 { height: .25rem; }
+.bedtime-page .w-1\.5 { width: .375rem; }
+.bedtime-page .h-1\.5 { height: .375rem; }
+.bedtime-page .w-2 { width: .5rem; }
+.bedtime-page .h-2 { height: .5rem; }
+.bedtime-page .w-64 { width: 16rem; }
+.bedtime-page .w-32 { width: 8rem; }
+.bedtime-page .h-32 { height: 8rem; }
+.bedtime-page .w-full { width: 100%; }
+.bedtime-page .h-full { height: 100%; }
+.bedtime-page .flex { display: flex; }
+.bedtime-page .flex-col { flex-direction: column; }
+.bedtime-page .items-center { align-items: center; }
+.bedtime-page .justify-center { justify-content: center; }
+.bedtime-page .relative { position: relative; }
+.bedtime-page .p-4 { padding: 1rem; }
+.bedtime-page .p-3 { padding: .75rem; }
+.bedtime-page .mt-4 { margin-top: 1rem; }
+.bedtime-page .mb-4 { margin-bottom: 1rem; }
+.bedtime-page .py-3 { padding-top: .75rem; padding-bottom: .75rem; }
+.bedtime-page .text-sm { font-size: .875rem; line-height: 1.25rem; }
+.bedtime-page .text-luna-textSecondary { color: #6b6b6b; }
+.bedtime-page .text-center { text-align: center; }
+.bedtime-page .italic { font-style: italic; }
+.bedtime-page .font-semibold { font-weight: 600; }
+.bedtime-page .text-white { color: #fff; }
+.bedtime-page img { display: block; vertical-align: middle; }
+.bedtime-page button { border: 0; cursor: pointer; }
+.bedtime-page .rounded-2xl { border-radius: 1rem; }
+.bedtime-page .rounded-full { border-radius: 9999px; }
+.bedtime-page .bg-luna-inputBg { background-color: #fffbf5; }
+.bedtime-page .bg-gradient-to-b { background-image: linear-gradient(to bottom, #f6f4ff, #eae4ff); }
+.bedtime-page .bg-gradient-to-r { background-image: linear-gradient(to right, #b9a8e5, rgba(185, 168, 229, .8)); }
+@media (min-width: 640px) {
+    .bedtime-page .sm\:w-72 { width: 18rem; }
+}
